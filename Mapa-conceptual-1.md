@@ -1,1 +1,1 @@
-![](https://www.dropbox.com/s/5sm82gvraf2bm2s/Esquema.jpg?dl=0)
+![](https://s16.postimg.org/q7jnwknfp/Esquema.jpg)
