@@ -1,0 +1,1 @@
+![](https://www.dropbox.com/s/5sm82gvraf2bm2s/Esquema.jpg?dl=0)
