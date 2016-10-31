@@ -12,7 +12,7 @@ Fases de la Gestión ágil:
 
 Pregunta 2:
 
-¿Cuál no es un modelos de gestión ágil?
+¿Cuál no forma parte de los modelos de gestión ágil?
 
 1. XP - eXtreme Programming. // si que es un modelo de gestión ágil.
 2. Scrum. // si que es un modelo de gestión ágil.
