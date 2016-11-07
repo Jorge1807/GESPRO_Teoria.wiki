@@ -42,4 +42,4 @@ c. El incremento es el resultado de cada sprint
 
 d. Las fases de las reuniones son planificación del sprint, seguimiento del sprint y revisión del sprint.
 
-La correcta es la b, ya que es la definición de pila del producto, no de pila de sprint. La pila de sprint es la lista de los trabajos que debe realizar un equipo durante el sprint para generar el incremento previsto
+La correcta es la b, ya que es la definición de pila del producto, no de pila de sprint. La pila de sprint es la lista de los trabajos que debe realizar un equipo durante el sprint para generar el incremento previsto.
