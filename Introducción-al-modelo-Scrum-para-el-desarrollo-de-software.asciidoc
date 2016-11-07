@@ -21,7 +21,7 @@ d) Las reuniones  // Las reuniones pertenecen a los elementos del Scrum y no al
 Rellene las palabras clave de Sprint:
 
 		
-Ciclo de desarrollo básico de ____ de duración ____ en el que se desarrolla un ____ del producto.
+Ciclo de desarrollo básico de ______________ de duración ____ en el que se desarrolla un ____ del producto.
 
 
 Solución:
