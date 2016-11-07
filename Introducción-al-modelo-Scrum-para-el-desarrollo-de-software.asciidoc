@@ -30,6 +30,7 @@ Solución:
 Ciclo de desarrollo básico de Scrum de duración breve en el que se desarrolla un incremento del producto.
 
 Pregunta 2
+
 Selecciona la opción falsa
 
 a. Las personas que intervienen o tienen relación con el proyecto, se clasifican en comprometidos e implicados
