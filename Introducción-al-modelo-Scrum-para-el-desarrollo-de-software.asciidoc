@@ -29,7 +29,7 @@ Solución:
 
 Ciclo de desarrollo básico de Scrum de duración breve en el que se desarrolla un incremento del producto.
 
-## Pregunta 2
+## Pregunta 3
 
 Selecciona la opción falsa
 
