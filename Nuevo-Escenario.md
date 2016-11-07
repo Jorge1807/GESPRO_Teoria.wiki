@@ -2,7 +2,7 @@
 
 
 
-#
+# PREGUNTAS
 ## Pregunta 1 
 ¿Cuáles son los puntos clave de la gestión predictiva o clásica? a. Estimar cual va a ser el trabajo necesario y gestionar la ejecución, el trabajo se desarrolla en fases, división del trabajo en equipos de especialistas y desarrollo basado en procesos. b. Incertidumbre consustancial al entorno y la cultura de la organización, equipos auto-organizados, control sutil y difusión y transferencia del conocimiento. c. Desarrollo del trabajo en fases, equipos auto-organizados y desarrollo basado en procesos. La correcta es a. La b no es, ya que corresponde a los puntos clave de la gestión ágil. La c no es, ya que es una mezcla entre clásica y ágil.
 
