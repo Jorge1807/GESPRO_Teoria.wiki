@@ -2,8 +2,8 @@
 
 # PREGUNTAS
 
-Control de la evolución del proyecto:
 
+## Pregunta 1
 ¿Cuál de las siguientes prácticas no forma parte de las prácticas que realiza 
 el Scrum para controlar la evolución del proyecto?
 
@@ -17,7 +17,7 @@ d) Las reuniones  // Las reuniones pertenecen a los elementos del Scrum y no al
 					 control de la evolución del proyecto
 
 
-
+## Pregunta 2
 Rellene las palabras clave de Sprint:
 
 		
@@ -29,7 +29,7 @@ Solución:
 
 Ciclo de desarrollo básico de Scrum de duración breve en el que se desarrolla un incremento del producto.
 
-Pregunta 2
+## Pregunta 2
 
 Selecciona la opción falsa
 
