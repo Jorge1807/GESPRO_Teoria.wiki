@@ -8,6 +8,7 @@ Control de la evolución del proyecto:
 el Scrum para controlar la evolución del proyecto?
 
 a) Revisión de las iteraciones. // si que pertenece a control de la evolución del proyecto
+
 b) Desarrollo incremental. // si que pertenece a control de la evolución del proyecto
 c) Auto-orgnanización  // si que pertenece a control de la evolución del proyecto
 d) Las reuniones  // Las reuniones pertenecen a los elementos del Scrum y no al 
