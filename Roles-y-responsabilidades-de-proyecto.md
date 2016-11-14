@@ -17,4 +17,14 @@ Garantía de producto -                         - Equipo
 
 ## Pregunta 2 
 
+Señala la afirmación falsa:
+
+a) Las responsabilidades de gestión del producto las debe asumir una única persona.
+
+b) Un equipo, se recomienda que tenga un tamaño mayor a 10 personas.
+
+c) El propietario del producto debe conocer perfectamente el entorno de negocio del cliente.
+
+Respuesta: b, ya que un equipo se recomienda que sea de entre 4 y 8 personas
+
 ## Pregunta 3
