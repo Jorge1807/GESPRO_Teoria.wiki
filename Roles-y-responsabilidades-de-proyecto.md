@@ -6,7 +6,7 @@ a) Responsabilidad de funcionamiento de Scrum -        - Product Manager a)
 b) Responsabilidad de gestión del producto -           - Scrum Master b)
 
 c) Responsabilidad de auto-organización 
-y uso de prácticas y tecnologías ágiles -              - Product Owner c)
+y uso de prácticas y tecnologías ágiles -              - ProductOwner c)
 
 d) Garantía de gestión de producto -                   - Gestor específico para el funcionamiento de scrum d) 
 
