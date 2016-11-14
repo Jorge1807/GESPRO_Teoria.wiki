@@ -1,3 +1,6 @@
+###Diagrama
+![](http://i.imgur.com/mAnxsWk.jpg)
+
 ## Pregunta 1
 **Relacione cada responsabilidad con la persona o grupo al que pertenece.**
 
