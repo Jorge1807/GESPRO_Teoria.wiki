@@ -18,3 +18,11 @@ f) Garantía de producto -                              - Scrum Master f)
 ## Pregunta 2 
 
 ## Pregunta 3
+Los aspectos de las responsabilidades de procesos son:
+
+a) Equilibrio sistémico de la organización, coherencia del modelo y medios y formación.
+
+b) Producto, auto-organización y tecnología ágil.
+
+c) Configuración de Scrum, mejora continua y garantía de funcionamiento de Scrum en cada proyecto.
+
