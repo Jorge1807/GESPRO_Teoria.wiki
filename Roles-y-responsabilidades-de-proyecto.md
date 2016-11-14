@@ -1,18 +1,18 @@
 ## Pregunta 1
-Relacione cada responsabilidad con la persona o grupo al que pertenece.
+**Relacione cada responsabilidad con la persona o grupo al que pertenece.**
 
-Responsabilidad de funcionamiento de Scrum -        - Product Manager
+a) Responsabilidad de funcionamiento de Scrum -        - Product Manager a)
 
-Responsabilidad de gestión del producto -           - Scrum Master
+b) Responsabilidad de gestión del producto -           - Scrum Master b)
 
-Responsabilidad de auto-organización 
-y uso de prácticas y tecnologías ágiles -           - Product Owner
+c) Responsabilidad de auto-organización 
+y uso de prácticas y tecnologías ágiles -              - Product Owner c)
 
-Garantía de gestión de producto -                   - Gestor específico para el funcionamiento de scrum 
+d) Garantía de gestión de producto -                   - Gestor específico para el funcionamiento de scrum d) 
 
-Garantía de funcionamiento de Scrum -               - Product Manager 
+e) Garantía de funcionamiento de Scrum -               - Product Manager e)
 
-Garantía de producto -                              - Equipo 
+f) Garantía de producto -                              - Equipo f)
 
 
 ## Pregunta 2 
