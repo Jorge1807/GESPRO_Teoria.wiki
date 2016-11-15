@@ -8,6 +8,8 @@ b) En los proyectos predictivos, los requisitos del sistema suelen especificarse
 
 c) La pila del producto evoluciona durante el desarrollo
 
+La respuesa es a, es responsabilidad del cliente.
+
 
 ## Pregunta 2
 
@@ -32,3 +34,13 @@ que está completamente terminada y operativa, en condiciones de ser entregada a
 
 
 ## Pregunta 4
+
+Señala cuál es la característica principal del incremento:
+
+a) Es una parte del producto que está terminada, pero no operativa
+
+b) Es una parte del producto que está terminada y operativa
+
+c) Es una parte del producto que aún no está terminada.
+
+La respuesta es b
