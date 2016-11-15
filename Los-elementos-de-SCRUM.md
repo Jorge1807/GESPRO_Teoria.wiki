@@ -29,3 +29,6 @@ que está completamente [---------] y [---------], en condiciones de ser entrega
 
 El incremento es la parte de producto producida en un sprint, y tiene como características:
 que está completamente terminada y operativa, en condiciones de ser entregada al cliente final.
+
+
+## Pregunta 4
