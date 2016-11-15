@@ -18,7 +18,7 @@ Marca los elementos centrales del ciclo ágil Scrum que forman los requísitos d
 
 	[*]- Pila de Sprint (Sprint Backlog)
 
-	[*]- Incremento
+	[ ]- Incremento
 
 	[ ]- Ninguno de ellos
 
