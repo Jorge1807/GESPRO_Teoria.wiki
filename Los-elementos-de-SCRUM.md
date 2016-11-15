@@ -1,4 +1,4 @@
-![]([img]http://i.imgur.com/iZpj2hf.jpg[/img])
+![](http://i.imgur.com/iZpj2hf.jpg)
 
 ## Pregunta 1
 
