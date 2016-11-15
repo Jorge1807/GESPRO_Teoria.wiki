@@ -13,6 +13,7 @@ c) La pila del producto evoluciona durante el desarrollo
 
 
 Marca los elementos centrales del ciclo ágil Scrum que forman los requísitos del sistema:
+
 	[*]- Pila de productos (Product Backlog)
 
 	[*]- Pila de Sprint (Sprint Backlog)
