@@ -1,3 +1,5 @@
+![]([img]http://i.imgur.com/iZpj2hf.jpg[/img])
+
 ## Pregunta 1
 
 Señala la afirmación falsa:
