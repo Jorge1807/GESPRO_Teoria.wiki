@@ -25,7 +25,7 @@ Marca los elementos centrales del ciclo ágil Scrum que forman los requísitos d
 ## Pregunta 3
 
 El incremento es la parte de producto producida en un [---------], y tiene como características:
-que está completamente [---------] y [---------], en condiciones de ser entregada al cliente final.
+que está completamente [---------] y [---------], en condiciones de ser entregada al [---------] final.
 
 El incremento es la parte de producto producida en un sprint, y tiene como características:
 que está completamente terminada y operativa, en condiciones de ser entregada al cliente final.
