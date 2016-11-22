@@ -9,7 +9,9 @@ En la segunda, se ________ éstos para determinar las ______ necesarias, estimar
 
 ## Pregunta 2
 
-Resultados de la fase seguimiento del sprint.
+¿Cuáles son los resultados de la fase seguimiento del sprint?
+
+Respuesta: Pila del sprint y gráfico de avance(burn-down) actualizados.
 
 
 ## Pregunta 3
