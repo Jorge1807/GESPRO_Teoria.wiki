@@ -30,7 +30,11 @@ Respuesta: Pila del sprint y gráfico de avance(burn-down) actualizados.
 ## RESUMEN REUNIONES
 
 1 CONCEPTO --> PRODUCT OWNER --> P.Backlog
+
 2 ESPECULACIÓN --> PLANIFICACIÓN SPRINT --> P.SPRINT
-3 EXPLORACIÓN --> REUNIONES DIARIAS ---> ?
+
+3 EXPLORACIÓN --> REUNIONES DIARIAS ---> ? ( mediciones )
+
 4 REUNIÓN --> REVISIÓN DEL SPRINT(para el cliente) --> FEEDBACK ( QUE ACTUALIZA P.Backlog )
-5 CIERRE --> RETROSPECTIVA(para el equipo) --> 
+
+5 CIERRE --> RETROSPECTIVA(para el equipo) --> mejor planificación para sprint posteriores
