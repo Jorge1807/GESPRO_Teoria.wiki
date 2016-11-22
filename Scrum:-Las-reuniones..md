@@ -1,4 +1,4 @@
-
+![](http://i.imgur.com/t1XsiWa.png)
 ## Pregunta 1
 
 Rellene los huecos de acuerdo a la reunion de la planificación del sprint.
