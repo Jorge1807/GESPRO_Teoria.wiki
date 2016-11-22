@@ -13,3 +13,13 @@ Resultados de la fase seguimiento del sprint.
 
 
 ## Pregunta 3
+
+¿Qué custiones expone cada miembro del grupo en las reuniones diarias?
+
+1.- Tarea en la que trabajó ayer.
+
+2.- Tarea o tareas en las que trabajará hoy.
+
+3.- Si va a necesitar alguna cosa especial o prevé algún impedimento para realizar su trabajo.
+
+4.- Todas ellas. // correcta
