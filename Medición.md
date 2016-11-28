@@ -17,7 +17,7 @@ A) Avance ideal de un sprint.
 B)Avance normal de un sprint.
 ![](http://i.imgur.com/OtLuigQ.png)
 
-C) Un sprint sub-estimado-
+C) Un sprint sub-estimado
 ![](http://i.imgur.com/yh5b3O8.png)
 
 D) Un sprint sobre-estimado.
