@@ -6,7 +6,10 @@
 
 
 ## Pregunta 2
+Complete el texto:
+_________,__________ y _________ son las tres magnitudes que mide la gestión de proyectos ágil, y componen la fórmula de la velocidad, definiendola como: cantidad de trabajo realizada por unidad de tiempo.
 
+Respuesta: Velocidad, trabajo y tiempo.
 
 ## Pregunta 3
 Relaciona cada imagen con su descripción:
