@@ -4,6 +4,14 @@
 
 ## Pregunta 1
 
+¿Qué 3 fondos de escala, o de zoom considera Scrum Management?
+
+1. Desarrollo y gestión de la solución técnica.
+
+2. Gestión de proyecto.
+
+3. Gestión de la organización.
+
 
 ## Pregunta 2
 Complete el texto:
