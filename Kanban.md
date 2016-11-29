@@ -31,7 +31,7 @@ Respuesta d)
 
 ## Pregunta 3
 
-Para que se puede utilizar la señalización Kanban en la gestión de un proyecto:
+¿Para que se puede utilizar la señalización Kanban en la gestión de un proyecto?
 
 Respuesta:
 
