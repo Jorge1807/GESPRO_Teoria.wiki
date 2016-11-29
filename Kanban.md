@@ -1,5 +1,5 @@
 #Diagrama
-![](http://i.imgur.com/i0wM2Uz.jpg)
+![](http://i.imgur.com/aBGUAyl.jpg)
 
 ## Pregunta 1
 
