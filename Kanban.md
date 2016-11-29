@@ -28,4 +28,16 @@ c)  Produce un ritmo de trabajo sostenido y evita
 d) Detección temprana de problemas
 
 Respuesta d)
+
 ## Pregunta 3
+
+Para que se puede utilizar la señalización Kanban en la gestión de un proyecto:
+
+Respuesta:
+
+-Ofrecer información de seguimiento del
+proyecto.
+
+
+-Herramienta de gestión y control del ritmo del
+proyecto.
