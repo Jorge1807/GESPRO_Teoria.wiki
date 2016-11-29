@@ -1,3 +1,6 @@
+#Diagrama
+![](http://i.imgur.com/i0wM2Uz.jpg)
+
 ## Pregunta 1
 
 Complete este texto.
