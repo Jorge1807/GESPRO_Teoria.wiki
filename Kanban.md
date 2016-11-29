@@ -11,12 +11,20 @@ Es un sistema de señalización para desencadenar acciones.
 
 ## Pregunta 2 
 Señale la opción falsa. Kaban como herramienta de gestion aporta:
+
+
 a) Monitorización y regulación del flujo y carga
    de trabajo.
+
+
 b) Genera un flujo de trabajo que lleva los
    problemas a la superficie.
+
+
 c)  Produce un ritmo de trabajo sostenido y evita
     la ley de Parkinson.
+
+
 d) Detección temprana de problemas
 
 Respuesta d)
